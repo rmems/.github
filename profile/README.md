@@ -14,7 +14,9 @@ I’m an AI engineering student building a four-plus-year independent research a
 
 This started as a larger research workspace. I split it up as the pieces took on different jobs: one library encodes signals as spikes, another handles neuron dynamics, and an experiment can use either one without pulling in the whole stack.
 
-I don’t expect to finish every prototype or work on all of these repos at once. Sometimes a repo sits for months until a new experiment gives me a reason to pick it up again. I want the useful pieces to be easy to find, test, and reuse when that happens. Some pieces are published libraries; others are working experiments or early prototypes. A repo’s place in the map below doesn’t imply an integration is already built.
+This is a four-plus-year independent research program. I work on a few tracks at a time, and I don’t expect every prototype to become a finished project. When I pause an experiment, I try to leave something I can pick up later: a runnable prototype, a test fixture, or notes on what worked and what didn’t. Sometimes a component sits for months before another experiment needs it. When that happens, I can build on what I already learned instead of starting over.
+
+Some pieces are published libraries; others are working experiments or early prototypes. A repo’s place in the map below doesn’t imply an integration is already built.
 
 ## Research programs
 
